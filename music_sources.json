@@ -1,0 +1,67 @@
+{
+  "sources": [
+    {
+      "Id": "kugou",
+      "Name": "酷狗",
+      "Enabled": true,
+      "SearchUrl": "https://songsearch.kugou.com/song_search_v2?keyword={kw}&page=1",
+      "SongUrl": "https://m.kugou.com/app/i/getSongInfo.php?cmd=playInfo&hash={id}",
+      "Referer": "https://m.kugou.com/",
+      "Cookie": ""
+    },
+    {
+      "Id": "bilibili",
+      "Name": "哔哩哔哩",
+      "Enabled": true,
+      "SearchUrl": "https://api.bilibili.com/x/web-interface/search/type?__refresh__=true&_extra=&context=&page=1&page_size=42&platform=pc&highlight=1&single_column=0&keyword={kw}&category_id=&search_type=video&dynamic_offset=0&preload=true&com2co=true",
+      "SongUrl": "",
+      "Referer": "https://search.bilibili.com/",
+      "Cookie": "buvid3=0"
+    },
+    {
+      "Id": "netease",
+      "Name": "网易云",
+      "Enabled": false,
+      "SearchUrl": "https://music.163.com/api/search/get/web?s={kw}&type=1&limit=30",
+      "SongUrl": "https://music.163.com/song/media/outer/url?id={id}.mp3",
+      "Referer": "https://music.163.com/",
+      "Cookie": ""
+    },
+    {
+      "Id": "kuwo",
+      "Name": "酷我",
+      "Enabled": false,
+      "SearchUrl": "https://www.kuwo.cn/search/searchMusicBykeyWord?vipver=1&client=kt&ft=music&cluster=0&strategy=2012&encoding=utf8&rformat=json&mobi=1&issubtitle=1&show_copyright_off=1&pn=1&rn=30&all={kw}",
+      "SongUrl": "https://www.kuwo.cn/api/v1/www/music/playUrl?mid={id}&type=music&httpsStatus=1&reqId=&plat=web_www&from=",
+      "Referer": "https://www.kuwo.cn/",
+      "Cookie": ""
+    },
+    {
+      "Id": "migu",
+      "Name": "咪咕",
+      "Enabled": false,
+      "SearchUrl": "https://m.music.migu.cn/migu/remoting/scr_search_tag?rows=20&type=2&keyword={kw}",
+      "SongUrl": "",
+      "Referer": "https://m.music.migu.cn/",
+      "Cookie": ""
+    },
+    {
+      "Id": "meting1",
+      "Name": "聚合·Meting",
+      "Enabled": false,
+      "SearchUrl": "https://api.i-meto.com/meting/api?server=netease&type=search&keyword={kw}",
+      "SongUrl": "https://api.i-meto.com/meting/api?server=netease&type=url&id={id}",
+      "Referer": "",
+      "Cookie": ""
+    },
+    {
+      "Id": "meting2",
+      "Name": "聚合·Meting2",
+      "Enabled": false,
+      "SearchUrl": "https://api.injahow.cn/meting/?server=netease&type=search&keyword={kw}",
+      "SongUrl": "https://api.injahow.cn/meting/?server=netease&type=url&id={id}",
+      "Referer": "",
+      "Cookie": ""
+    }
+  ]
+}
